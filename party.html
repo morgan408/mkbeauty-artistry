@@ -585,7 +585,6 @@ function lockPage(){
     eventDay = d;
     document.getElementById('gDate').textContent = d.toLocaleDateString('en-US', {weekday:'long', year:'numeric', month:'long', day:'numeric'});
     const cutoff = new Date(d.getTime() - CUTOFF_DAYS * 86400000);
-    document.getElementById('cutoffNote').textContent = 'You can come back to this link and update anything until ' + cutoff.toLocaleDateString('en-US', {month:'long', day:'numeric'}) + '.';
   }
   const venue = [ev["Venue"], ev["City / Address"]].filter(Boolean).join(', ');
   document.getElementById('gSub').innerHTML = esc(guest.services || guest.role || '') + (venue ? '<div class="xvenue">' + esc(venue) + '</div>' : '');
@@ -611,7 +610,6 @@ function lockPage(){
   (guest.inspo || []).slice(0, 4).forEach((u, i) => { inspo[i] = u || null; });
   completed = guest.status === 'Complete';
   renderSelfie(guest.selfie); renderInspo();
-  if (guest.editsLocked) lockPage();
   updateTag();
   fitWordmark();
 })();
