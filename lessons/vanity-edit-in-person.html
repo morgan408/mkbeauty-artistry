@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Vanity Edit, In Person | MKBeauty</title>
+<meta property="og:title" content="The Vanity Edit, In Person | MKBeauty">
+<meta property="og:description" content="A private two and a half hour makeup lesson, in your home or mine. Your everyday face, and how to take it into evening.">
+<meta property="og:site_name" content="MKBeauty Artistry">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400..600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#4E1A26; --wine-2:#5C2230; --bordeaux:#2A070C; --cashmere:#DDC8B3; --greige:#9F8E87;
+  --porcelain:#F3EEE7; --linen:#EAE1D7; --paper:#FBF7F2; --blush:#D9AEB5; --soft:#5A3F42; --line:#E3D7CA;
+  --cream:#F1E4DE;
+  --grain:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;overflow-x:hidden;background:var(--porcelain);}
+body{font-family:'Inter Tight',sans-serif;font-weight:450;color:var(--bordeaux);-webkit-tap-highlight-color:transparent;}
+em{font-style:italic;color:var(--wine-2);}
+.serif{font-family:'Instrument Serif',serif;font-weight:400;}
+.eb{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:500;}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px;}
+.tex{position:relative;isolation:isolate;}
+.tex::after{content:"";position:absolute;inset:0;background-image:var(--grain);opacity:.14;mix-blend-mode:multiply;pointer-events:none;border-radius:inherit;z-index:-1;}
+
+/* hero */
+.hero{background:var(--wine);color:var(--cream);border-radius:0 0 36px 36px;overflow:hidden;}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 24px 0;}
+.logo{display:grid;grid-template-columns:auto auto;column-gap:10px;align-items:center;justify-items:end;line-height:1;text-decoration:none;}
+.logo .est{grid-row:1/3;font-size:7.5px;letter-spacing:.3em;text-transform:uppercase;color:rgba(241,228,222,.45);padding-right:10px;border-right:1px solid rgba(241,228,222,.22);align-self:stretch;display:flex;align-items:center;}
+.logo .l1{grid-column:2;font-family:'Instrument Serif',serif;font-size:15px;letter-spacing:.06em;color:rgba(241,228,222,.85);}
+.logo .l2{grid-column:2;font-family:'Instrument Serif',serif;font-style:italic;font-size:13px;color:rgba(241,228,222,.6);margin-right:2px;}
+.top .back{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(241,228,222,.6);text-decoration:none;padding:12px 0;}
+.hbody{padding:42px 24px 38px;max-width:760px;margin:0 auto;}
+.kicker{font-family:'Instrument Serif',serif;font-style:italic;font-size:30px;line-height:1;color:var(--blush);}
+.reserved{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(241,228,222,.55);margin-top:14px;}
+.hero h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:52px;line-height:.92;text-transform:uppercase;margin:10px 0 0;color:var(--cream);}
+.hero h1 span{display:block;}
+.hsub{font-size:15px;line-height:1.6;color:rgba(241,228,222,.78);max-width:420px;margin-top:16px;}
+.rule{height:1px;background:rgba(217,174,181,.5);margin:24px 0 16px;}
+.meta{display:grid;grid-template-columns:1fr;gap:12px;}
+.meta .eb{color:rgba(241,228,222,.55);font-size:9.5px;}
+.meta .v{font-family:'Instrument Serif',serif;font-size:19px;line-height:1.25;margin-top:3px;}
+.hcta{margin-top:28px;}
+@media(min-width:700px){.hero{border-radius:0 0 44px 44px}.kicker{font-size:38px}.hero h1{font-size:78px}.meta{grid-template-columns:1fr 1fr 1fr}.hbody{padding:56px 32px 46px}}
+
+/* buttons */
+.btn{display:flex;align-items:center;justify-content:center;width:100%;max-width:320px;min-height:48px;border-radius:999px;background:var(--wine-2);color:var(--cream);font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border:none;}
+.btn.light{background:var(--cream);color:var(--wine);}
+.btn.ghost{background:transparent;color:var(--wine-2);border:1px solid var(--wine-2);}
+.btn:focus-visible{outline:2px solid var(--blush);outline-offset:3px;}
+.center .btn{margin:0 auto 10px;}
+
+/* welcome */
+.welcome{text-align:center;padding:46px 10px 6px;}
+.welcome .serif{font-size:34px;line-height:1.1;}
+.welcome p{color:var(--soft);max-width:440px;margin:14px auto 0;font-size:15px;line-height:1.6;}
+
+.sec{margin-top:36px;}
+.sec > .eb{color:var(--greige);margin:0 6px 12px;}
+
+/* rooms */
+.room{background:var(--linen);border-radius:28px;overflow:hidden;}
+.room + .room{margin-top:14px;}
+.room-head{position:relative;padding:24px 24px 22px;min-height:118px;overflow:hidden;}
+.room-num{position:absolute;right:14px;top:-18px;font-family:'Instrument Serif',serif;font-size:100px;line-height:1;color:var(--linen);
+  text-shadow:-1px -1px 1px rgba(255,255,255,.6),1px 1px 1px rgba(80,50,40,.26),2px 3px 6px rgba(80,50,40,.14);pointer-events:none;}
+.room-title{position:relative;padding-right:70px;}
+.room-title .eb{color:#8A7064;}
+.room-title h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;line-height:1.05;margin:4px 0 0;}
+.room-title .hint{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.55;}
+.aside{font-size:13.5px;color:var(--soft);margin:14px 8px 0;line-height:1.55;}
+
+/* rows / cards */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:4px 22px;}
+.row{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);}
+.row:last-child{border-bottom:none;}
+.row .mk{flex:none;width:28px;font-family:'Instrument Serif',serif;font-style:italic;font-size:20px;color:var(--wine-2);line-height:1.2;}
+.row .t{font-size:15px;font-weight:500;}
+.row .d{font-size:13.5px;color:var(--soft);line-height:1.5;margin-top:3px;}
+.step .mk{width:34px;height:34px;border-radius:50%;border:1px solid var(--wine-2);display:flex;align-items:center;justify-content:center;font-size:17px;}
+.step .t{font-family:'Instrument Serif',serif;font-weight:400;font-size:21px;}
+
+/* investment */
+.total{background:var(--bordeaux);color:var(--cream);border-radius:28px;padding:32px 22px;text-align:center;}
+.total .eb{color:var(--blush);}
+.total .n{font-family:'Instrument Serif',serif;font-size:60px;line-height:1;margin-top:12px;}
+.total .s{font-size:13.5px;color:rgba(241,228,222,.75);margin-top:10px;line-height:1.55;}
+.split{display:flex;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(241,228,222,.16);}
+.split>div{flex:1;}
+.split .a{font-family:'Instrument Serif',serif;font-size:30px;}
+.split .l{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(241,228,222,.6);margin-top:4px;line-height:1.4;}
+
+/* book */
+.book{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:30px 22px;text-align:center;}
+.book .eb{color:var(--greige);}
+.book .ttl{font-family:'Instrument Serif',serif;font-size:30px;margin:6px 0 8px;}
+.book p{font-size:14px;color:var(--soft);line-height:1.55;margin:0 auto 20px;max-width:380px;}
+.book .q{font-size:13px;color:var(--soft);margin:12px 0 0;}
+.book .q a{color:var(--wine-2);}
+
+.note{background:var(--linen);border-radius:22px;padding:18px 20px;font-size:14px;line-height:1.6;color:var(--soft);}
+.note .eb{color:#8A7064;margin-bottom:6px;}
+.note p{margin:0 0 8px;}
+.note p:last-child{margin:0;}
+
+/* sign off */
+.signoff{background:var(--bordeaux);border-radius:30px;padding:46px 22px;margin-top:40px;text-align:center;}
+.signoff .paper{background:#F4EDE3;max-width:360px;margin:0 auto;border-radius:6px;padding:30px 24px;position:relative;box-shadow:0 16px 34px rgba(0,0,0,.4);}
+.signoff .paper::before{content:"";position:absolute;inset:10px;border:1px solid #E0D3C2;border-radius:3px;pointer-events:none;}
+.signoff .eb{color:var(--greige);position:relative;}
+.signoff .serif{font-style:italic;font-size:40px;color:var(--wine-2);position:relative;margin:6px 0;}
+.signoff p{font-size:14px;color:var(--soft);position:relative;margin:0;line-height:1.55;}
+.signoff .ph{position:relative;margin-top:14px;font-size:12px;letter-spacing:.18em;}
+.foot{text-align:center;padding:40px 20px 50px;}
+.foot .b{font-family:'Instrument Serif',serif;font-style:italic;font-size:24px;}
+.foot .s{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--greige);margin-top:4px;}
+.foot .c{font-size:12px;color:var(--soft);margin-top:10px;}
+.foot .c a{color:var(--soft);text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header class="hero tex">
+  <div class="top">
+    <a class="logo" href="https://mkbeauty-artistry.vercel.app/"><span class="est">Est.</span><span class="l1">MKBeauty</span><span class="l2">Artistry</span></a>
+    <a class="back" href="https://mkbeauty-artistry.vercel.app/lessons">All Lessons</a>
+  </div>
+  <div class="hbody">
+    <div class="kicker">In Person</div>
+    <div class="reserved">A Private Makeup Lesson</div>
+    <h1><span>The Vanity</span><span>Edit</span></h1>
+    <div class="hsub">Your everyday face, and how to take it into evening. Learned on your own face, at your own vanity.</div>
+    <div class="rule"></div>
+    <div class="meta">
+      <div><div class="eb">The Time</div><div class="v">3 hours together</div></div>
+      <div><div class="eb">The Place</div><div class="v">Your home or mine</div></div>
+      <div><div class="eb">The Hours</div><div class="v">Evenings &amp; weekends</div></div>
+    </div>
+    <div class="hcta"><a class="btn light" id="heroCta" href="#book">Book Your Consultation</a></div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="welcome">
+    <div class="serif">Times are flexible.<br><em>The number is not.</em></div>
+    <p>Spots are limited. Every lesson is one on one, built around your face, your products, and how you actually live.</p>
+  </div>
+
+  <div class="sec">
+    <div class="eb">The Lesson</div>
+
+    <div class="room tex">
+      <div class="room-head"><div class="room-num">01</div><div class="room-title">
+        <div class="eb">First</div>
+        <h2>The <em>Everyday</em> Face</h2>
+        <div class="hint">Skin prep, base, cheek, a soft defined eye, brows, and lip. The look you can do in the morning without thinking twice.</div>
+      </div></div>
+    </div>
+
+    <div class="room tex">
+      <div class="room-head"><div class="room-num">02</div><div class="room-title">
+        <div class="eb">Then</div>
+        <h2>The <em>Evening</em> Turn</h2>
+        <div class="hint">Using what's already on your face: deepen the eye, add a liner or shimmer moment, bring the lip up, and set it to last the night.</div>
+      </div></div>
+    </div>
+
+    <div class="aside">Prefer something specific? A look of your choice is always an option.</div>
+  </div>
+
+  <div class="sec">
+    <div class="eb">What's Included</div>
+    <div class="card">
+      <div class="row"><div class="mk">i.</div><div><div class="t">Complimentary 30 minute consultation</div><div class="d">By video, before we ever pick up a brush. We talk through your skin, your routine, and the look you want.</div></div></div>
+      <div class="row"><div class="mk">ii.</div><div><div class="t">Two and a half hour private lesson</div><div class="d">In person, in your home or mine. You do the work on your own face while I guide every step.</div></div></div>
+      <div class="row"><div class="mk">iii.</div><div><div class="t">Your full product suggestion list</div><div class="d">What to use for your everyday face, plus the few additions that take it into evening.</div></div></div>
+      <div class="row"><div class="mk">iv.</div><div><div class="t">Your tips and tricks outline</div><div class="d">A day to night guide to follow on your own, yours to keep.</div></div></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="total tex">
+      <div class="eb">Your Investment</div>
+      <div class="n">$300</div>
+      <div class="s">Consultation, two and a half hour lesson,<br>product list, and outline.</div>
+      <div class="split">
+        <div><div class="a">$100</div><div class="l">Holds your spot</div></div>
+        <div><div class="a">$200</div><div class="l">Due at your<br>consultation</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="eb">How It Works</div>
+    <div class="card">
+      <div class="row step"><div class="mk">1</div><div><div class="t">Book your consultation</div><div class="d">Pick a thirty minute time that works for you.</div></div></div>
+      <div class="row step"><div class="mk">2</div><div><div class="t">Hold your spot</div><div class="d">A $100 deposit reserves your spot and goes toward your $300 investment.</div></div></div>
+      <div class="row step"><div class="mk">3</div><div><div class="t">Your consultation</div><div class="d">We plan your look, choose your place, and set your lesson date. The remaining $200 is due here.</div></div></div>
+      <div class="row step"><div class="mk">4</div><div><div class="t">Your lesson</div><div class="d">Your product list arrives ahead of time so you're ready to go.</div></div></div>
+      <div class="row step"><div class="mk">5</div><div><div class="t">Your outline</div><div class="d">Your day to night guide arrives afterward, yours to keep.</div></div></div>
+    </div>
+  </div>
+
+  <div class="sec" id="book">
+    <div class="book">
+      <div class="eb" id="bookEb">Reserve Your Spot</div>
+      <div class="ttl" id="bookTtl">Book your <em>consultation</em></div>
+      <p id="bookHint">Choose a time that works for you. Evening and weekend times are available.</p>
+      <div class="center" id="openBtns">
+        <a class="btn" id="bookBtn" href="#" target="_blank" rel="noopener">Book Your Consultation</a>
+        <div class="q">Questions first? <a id="textLink" href="#">Send a text</a> or <a id="dmLink" href="#" target="_blank" rel="noopener">message on Instagram</a>.</div>
+      </div>
+      <div class="center" id="waitBtns" style="display:none;">
+        <a class="btn" id="dmBtn" href="#" target="_blank" rel="noopener">Message on Instagram</a>
+        <a class="btn ghost" id="textBtn" href="#">Send a Text</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="note">
+      <div class="eb">A Note on Timing &amp; Deposits</div>
+      <p>Lessons take place in your home or mine, in the Chattanooga area. Lesson times are set together during your consultation.</p>
+      <p>Your $100 deposit is non-refundable. With at least 48 hours notice, your consultation or lesson can be moved once.</p>
+      <p>Questions? Text anytime at 770.856.1008.</p>
+    </div>
+  </div>
+
+  <div class="signoff tex">
+    <div class="paper">
+      <div class="eb">With Love</div>
+      <div class="serif">Merci</div>
+      <p>Questions, timing, or anything at all, I'm always a message away.</p>
+      <div class="ph">770.856.1008</div>
+    </div>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="b">MKBeauty Artistry</div>
+  <div class="s">Morgan Kelly Baird</div>
+  <div class="c"><a href="mailto:morgan@mkbeautyeducator.com">morgan@mkbeautyeducator.com</a> · 770.856.1008</div>
+</footer>
+
+<script>
+/* =====================================================================
+   CONFIG
+   SPOTS_OPEN: true while you're taking bookings. Once you hit your
+   number, flip this to false. The booking button hides and the page
+   switches to a waitlist that sends people to message you. No count is
+   ever shown. (The same consultation link serves the virtual page, so
+   only turn off the Google booking page if both offers are full.)
+   ===================================================================== */
+const SPOTS_OPEN = true;
+const BOOKING_URL = "https://calendar.app.google/dRX7vNYncecgn4Ny5";
+const INSTAGRAM_HANDLE = "mkbeauty5_mua";
+const PHONE = "+17708561008";
+
+const questionText = "Hi Morgan, I have a question about the in person Vanity Edit. ";
+const waitlistText = "Hi Morgan, I'd love to join the waitlist for the in person Vanity Edit. My name is ";
+const sms = body => "sms:" + PHONE + "?&body=" + encodeURIComponent(body);
+const dm = "https://ig.me/m/" + INSTAGRAM_HANDLE;
+
+document.getElementById('bookBtn').href = BOOKING_URL;
+document.getElementById('textLink').href = sms(questionText);
+document.getElementById('dmLink').href = dm;
+document.getElementById('dmBtn').href = dm;
+document.getElementById('textBtn').href = sms(waitlistText);
+
+if (!SPOTS_OPEN) {
+  document.getElementById('heroCta').textContent = 'Join the Waitlist';
+  document.getElementById('bookEb').textContent = 'Join the Waitlist';
+  document.getElementById('bookTtl').innerHTML = 'This round is <em>full</em>';
+  document.getElementById('bookHint').textContent = "Send me a message and you'll be first to hear when a spot opens.";
+  document.getElementById('openBtns').style.display = 'none';
+  document.getElementById('waitBtns').style.display = 'block';
+}
+</script>
+</body>
+</html>
