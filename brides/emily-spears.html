@@ -609,9 +609,9 @@ input[type=text],textarea,select{background:#fff;border-color:var(--line);}
       <div class="room-body">
         <div class="doc-links" style="margin-top:16px;" id="docLinks"></div>
         <div class="contract-card" style="display:block;margin:16px 0 8px;">
-          <div class="mini-lbl">Updated November 29</div>
-          <div class="contract-ttl" style="font-size:24px;margin:6px 0 8px;">One more <em>makeup</em> added</div>
-          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--soft);">We've added one more guest makeup ($125) to your wedding morning. Your total investment is now $775. With $375 already received, your final balance of $400 is due by Saturday, December 19, 2026.</p>
+          <div class="mini-lbl">Updated December 16</div>
+          <div class="contract-ttl" style="font-size:24px;margin:6px 0 8px;">Your updated <em>investment</em></div>
+          <p style="margin:0;font-size:15px;line-height:1.6;color:var(--soft);">Your investment now covers makeup for you and all five bridesmaids, plus a second artist so every application finishes on time. Your total investment is $1,025. With $375 already received, your final balance of $650 is due by Saturday, December 19, 2026.</p>
         </div>
         <div id="ledger"></div>
         <div class="balance" id="balanceBlock"><div class="l">Remaining Balance</div><div class="n" id="balanceAmt"></div><div class="s" id="balanceNote"></div></div>
@@ -658,12 +658,12 @@ const GUEST_PAGE = "/party";
 
 // Payment schedule. Update "status" to "Paid" (and add "received") as payments come in.
 const PAYMENTS = {
-  total: 775,
-  totalNote: "Bridal makeup and makeup for four guests. Lashes included, travel gifted.",
+  total: 1025,
+  totalNote: "Bridal makeup, makeup for five bridesmaids, and a second artist. Lashes included, travel gifted.",
   items: [
     { status: "Paid", label: "Booking fee", sub: "Secures Tuesday, December 29, 2026", received: "Received September 29, 2026 via Venmo", amount: 100 },
     { status: "Paid", label: "Half remaining balance", sub: "Invoiced November 17, 2026", received: "Received November 18, 2026", amount: 275 },
-    { status: "Due", label: "Final balance", sub: "By Saturday, December 19, 2026, includes one added makeup", amount: 400, short: "Dec 19" }
+    { status: "Due", label: "Final balance", sub: "By Saturday, December 19, 2026", amount: 650, short: "Dec 19" }
   ],
   previewNote: "Should you wish to schedule a preview, it is paid separately at the time of service."
 };
